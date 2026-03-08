@@ -1,0 +1,12 @@
+{
+  "name": "swarm-demo",
+  "version": "1.0.0",
+  "description": "A demo project for testing openclaw-swarm agent orchestration",
+  "main": "src/string-utils.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
